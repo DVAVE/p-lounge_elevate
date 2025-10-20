@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 340 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 340 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 15% 15%;
+
+    --primary: 345 75% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 345 100% 97%;
+    --secondary-foreground: 340 15% 15%;
+
+    --muted: 340 20% 96%;
+    --muted-foreground: 340 10% 50%;
+
+    --accent: 345 75% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 345 30% 92%;
+    --input: 345 30% 92%;
+    --ring: 345 75% 62%;
+
+    --radius: 0.75rem;
+    
+    --gradient-luxury: linear-gradient(135deg, hsl(345 75% 62% / 0.05), hsl(0 0% 100%));
+    --gradient-hero: linear-gradient(135deg, hsl(345 75% 62% / 0.15), hsl(340 100% 98%));
+    --shadow-luxury: 0 10px 40px -10px hsl(345 75% 62% / 0.2);
+    --shadow-soft: 0 4px 20px -4px hsl(340 20% 80% / 0.3);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 340 20% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 340 20% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 340 20% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 345 75% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 340 15% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 340 15% 15%;
+    --muted-foreground: 340 10% 65%;
+
+    --accent: 345 75% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 340 15% 20%;
+    --input: 340 15% 20%;
+    --ring: 345 75% 62%;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .elegant-shadow {
+    box-shadow: var(--shadow-luxury);
+  }
+  
+  .soft-shadow {
+    box-shadow: var(--shadow-soft);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+}
